@@ -1,0 +1,21 @@
+{
+  "repository": "ParthChittalwar/konnect-downloads",
+  "asset": "Konnect.apk",
+  "signerSha256": "17:1D:10:32:46:07:28:06:9D:8D:5B:3B:08:99:B4:6B:98:6D:54:7C:9A:60:36:FD:4F:5D:A4:C8:84:11:25:8C",
+  "screenshots": [],
+  "releases": [
+    {
+      "version": "1.0.0",
+      "versionCode": 10000,
+      "date": "2026-11-25",
+      "apk": "Konnect-1.0.0.apk",
+      "size": 45446330,
+      "sha256": "9a1c9c2fbc810746fd36667a7c60483cdbc7469431979dcb6584751992c4fcc5",
+      "minAndroid": "7.0",
+      "signerSha256": "17:1D:10:32:46:07:28:06:9D:8D:5B:3B:08:99:B4:6B:98:6D:54:7C:9A:60:36:FD:4F:5D:A4:C8:84:11:25:8C",
+      "notes": [
+        "First public release of Konnect (formerly Konvo)."
+      ]
+    }
+  ]
+}

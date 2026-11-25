@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Konnect — Instagram without the doomscroll (Android)</title>
+<meta name="description" content="Konnect is an unofficial Android app that opens the real Instagram website with Explore and Reels scrolling blocked. Stories, profiles, DMs and comments work as usual. Free APK download.">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="assets/favicon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <a class="brand" href="./"><img src="assets/icon-192.png" alt="" width="34" height="34"> Konnect</a>
+  <nav aria-label="Main"><a href="#install">Install</a><a href="#verify">Verify</a><a href="#update">Update</a><a href="#faq">FAQ</a><a href="privacy.html">Privacy</a></nav>
+</header>
+<main id="main">
+  <section class="hero" aria-labelledby="h1">
+    <img class="mark" src="assets/icon-192.png" alt="Konnect logo: two interlocking rings" width="84" height="84">
+    <h1 id="h1">Use Instagram. Skip the doomscroll.</h1>
+    <p class="lead">Konnect opens the real Instagram website inside an Android app and blocks the endless parts: Explore and Reels scrolling. Your account, your friends, your messages — nothing else changes.</p>
+    <a id="download" class="btn" href="https://github.com/ParthChittalwar/konnect-downloads/releases/latest" aria-disabled="false">Download the APK</a>
+    <p id="latest-meta" class="meta" aria-live="polite">Loading version information…</p>
+    <noscript><p class="meta">JavaScript is off: see the <a href="https://github.com/ParthChittalwar/konnect-downloads/releases/latest">latest release on GitHub</a>.</p></noscript>
+    <dl id="facts" class="facts" hidden>
+      <div><dt>Latest version</dt><dd id="fact-version"></dd></div>
+      <div><dt>Released</dt><dd id="fact-date"></dd></div>
+      <div><dt>Android</dt><dd id="fact-android"></dd></div>
+      <div><dt>Size</dt><dd id="fact-size"></dd></div>
+    </dl>
+    <p class="disclaimer"><strong>Unofficial app.</strong> Konnect is not affiliated with, endorsed by, or sponsored by Instagram or Meta. “Instagram” is a trademark of Meta Platforms, Inc.</p>
+  </section>
+
+  <section aria-labelledby="what">
+    <h2 id="what">What Konnect does</h2>
+    <div class="cols">
+      <div class="card"><h3>Works as usual</h3><ul>
+        <li>Log in with your own Instagram account</li><li>Home feed, Stories and profiles</li><li>Direct messages and comments</li><li>Search for people</li>
+        <li>Reels that a friend sends you in a chat open and play — one at a time</li></ul></div>
+      <div class="card"><h3>Blocked on purpose</h3><ul>
+        <li>The Explore page</li><li>The general Reels feed</li><li>Swiping on to “suggested” Reels after you open a shared one</li></ul></div>
+    </div>
+    <p>Konnect is not a copy of Instagram and has no feed of its own. It shows Instagram's actual website; the restrictions are applied on your phone. There are no settings to switch them off, so they hold when you are tired and tempted.</p>
+  </section>
+
+  <section id="shots-section" aria-labelledby="shots-h" hidden>
+    <h2 id="shots-h">Screenshots</h2>
+    <div id="shots" class="shots" role="list"></div>
+  </section>
+
+  <section id="install" aria-labelledby="install-h">
+    <h2 id="install-h">Install</h2>
+    <p class="meta">Requires an Android phone. There is no iPhone version.</p>
+    <ol>
+      <li>On your Android phone, tap <strong>Download</strong> above and open the downloaded <code>Konnect.apk</code> (from the browser's download list or the Files app).</li>
+      <li>Android will ask you to allow installs from that app (your browser or Files). Allow it once; you can turn it off again afterwards.</li>
+      <li>Tap <strong>Install</strong>. If Google Play Protect asks about an app it has not seen before, choose <strong>Scan app</strong> or <strong>Install anyway</strong>.</li>
+      <li>Open Konnect and log in on Instagram's own page.</li>
+    </ol>
+    <p class="note">Konnect is not on the Play Store, so Android treats it as an app from outside the store. That is why these prompts appear. You can check that your download is genuine — see “Verify your download” below.</p>
+  </section>
+
+  <section id="verify" aria-labelledby="verify-h" hidden>
+    <h2 id="verify-h">Verify your download</h2>
+    <p>Every release lists a SHA-256 checksum and the fingerprint of the signing certificate.</p>
+    <div class="table-wrap"><table>
+      <tr><th scope="row">APK SHA-256</th><td><code id="verify-sha"></code></td></tr>
+      <tr><th scope="row">Signing certificate SHA-256</th><td><code id="fp"></code></td></tr>
+    </table></div>
+    <details><summary>How to check</summary>
+      <p>On Windows PowerShell: <code>Get-FileHash .\Konnect.apk -Algorithm SHA256</code> — it must equal the checksum above. With the Android SDK build-tools: <code>apksigner verify --print-certs Konnect.apk</code> — the signer's SHA-256 must equal the certificate fingerprint above. Android itself refuses to install an update signed by a different certificate.</p>
+      <p>Konnect was previously called Konvo. The certificate's subject name may still read “Konvo Release”: it is the same signing key, kept so that existing installations update in place. Trust the fingerprint, not the name.</p>
+    </details>
+  </section>
+
+  <section id="update" aria-labelledby="update-h">
+    <h2 id="update-h">Update to a new version</h2>
+    <p>Updates are manual. Come back to this page, download the new APK and install it <strong>over</strong> the existing app. Android checks that the new file is signed by the same developer and is newer, and asks you to confirm. Your login and app data are kept.</p>
+    <p>Already using Konvo? Konnect is the same app under a new name: install it over Konvo and you stay logged in. If you ever see “App not installed”, see the FAQ. Do <strong>not</strong> uninstall first unless you have to: uninstalling deletes the app's data and you would need to log in again.</p>
+  </section>
+
+  <section id="history-section" aria-labelledby="history-h">
+    <h2 id="history-h">Version history</h2>
+    <div id="history"></div>
+    <p id="history-empty" class="meta" hidden>Nothing published yet. The first release will appear here.</p>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-h">
+    <h2 id="faq-h">Questions</h2>
+    <details><summary>Is Konnect official? Is it affiliated with Instagram?</summary><p>No. Konnect is an independent app. It is not made, endorsed or sponsored by Instagram or Meta. “Instagram” is a trademark of Meta Platforms, Inc.</p></details>
+    <details><summary>Could Instagram restrict my account for using it?</summary><p>Possibly. Instagram's terms are written for its own apps and website, and Instagram can change how its site works or ask you to verify a login at any time. Konnect does not automate anything, post for you or scrape data — it displays Instagram's website — but it is not an official app, so use it at your own risk and keep access to your account's recovery options.</p></details>
+    <details><summary>Does Konnect see my password or collect my data?</summary><p>You type your password on Instagram's own page inside the app. Konnect does not read, store or send your password, cookies or session, and it has no servers, accounts, ads or analytics. Details are on the <a href="privacy.html">privacy page</a>.</p></details>
+    <details><summary>Why isn't it on the Play Store?</summary><p>Konnect is distributed as a direct download for now. That also means it will not update itself: you update by installing a newer APK.</p></details>
+    <details><summary>Android says “App not installed” when I update.</summary><p>Usually one of: you have an older <em>test</em> build signed with a different key (uninstall it once, then install — you will need to log in again); the file you downloaded is older or the same version; the download is damaged (compare the SHA-256 above); or the phone is low on storage.</p></details>
+    <details><summary>Will an update keep me logged in?</summary><p>Yes when you install over the existing app (same developer signature, higher version). Uninstalling first removes the app's data, including the login.</p></details>
+    <details><summary>What if Instagram changes its website?</summary><p>Parts of Konnect may stop working until an update is released. Check this page for new versions.</p></details>
+    <details><summary>Is there an iPhone version?</summary><p>No. Konnect is Android only.</p></details>
+    <details><summary>How do I remove it?</summary><p>Uninstall it like any app (long-press the icon, then Uninstall). This also deletes its stored login.</p></details>
+  </section>
+</main>
+<footer>
+  <p>Konnect is an independent project and is not affiliated with, endorsed by, or sponsored by Instagram or Meta. Use at your own risk.</p>
+  <p><a href="privacy.html">Privacy</a> · <a data-releases href="https://github.com/ParthChittalwar/konnect-downloads/releases">All releases</a> · <a data-issues href="https://github.com/ParthChittalwar/konnect-downloads/issues">Report a problem</a> (please do not post passwords, codes or private messages)</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
