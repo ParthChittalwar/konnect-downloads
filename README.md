@@ -4,6 +4,8 @@
 
 **Download:** see the [latest release](../../releases/latest) or the website (GitHub Pages for this repository).
 
+**Webiste Link :** https://parthchittalwar.github.io/konnect-downloads/
+
 - Android only. Direct APK download; not on the Play Store. Updates are manual: install the new APK over the old one.
 - Independent project. Not affiliated with, endorsed by, or sponsored by Instagram or Meta. Use at your own risk.
 - Every release lists a SHA-256 checksum and the signing-certificate fingerprint.
