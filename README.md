@@ -4,7 +4,9 @@
 
 **Download:** see the [latest release](../../releases/latest) or the website (GitHub Pages for this repository).
 
-**Webiste Link :** https://parthchittalwar.github.io/konnect-downloads/
+## Official website
+
+[Download Konnect](https://parthchittalwar.github.io/konnect-downloads/)
 
 - Android only. Direct APK download; not on the Play Store. Updates are manual: install the new APK over the old one.
 - Independent project. Not affiliated with, endorsed by, or sponsored by Instagram or Meta. Use at your own risk.
@@ -24,3 +26,14 @@ Download the newer `Konnect.apk` and install it over the existing app. Your logi
 
 ## Problems
 Use [Issues](../../issues). Do not post passwords, codes or private messages.
+
+## License and ownership
+
+Konnect is proprietary software. All rights reserved.
+
+This repository contains only the public download website
+and distribution files. The Android application's source
+code is private and is not open-source.
+
+Konnect is not affiliated with, endorsed by, or sponsored
+by Instagram or Meta.
