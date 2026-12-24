@@ -2,8 +2,61 @@
   "repository": "ParthChittalwar/konnect-downloads",
   "asset": "Konnect.apk",
   "signerSha256": "17:1D:10:32:46:07:28:06:9D:8D:5B:3B:08:99:B4:6B:98:6D:54:7C:9A:60:36:FD:4F:5D:A4:C8:84:11:25:8C",
-  "screenshots": [],
+  "screenshots": [
+    {
+      "src": "assets/screenshots/dashboard.png",
+      "label": "Dashboard",
+      "alt": "Konnect 2.0 Dashboard on Android 16"
+    },
+    {
+      "src": "assets/screenshots/history.png",
+      "label": "History",
+      "alt": "Konnect 2.0 History on Android 16"
+    },
+    {
+      "src": "assets/screenshots/focus.png",
+      "label": "Focus",
+      "alt": "Konnect 2.0 Focus on Android 16"
+    },
+    {
+      "src": "assets/screenshots/limits.png",
+      "label": "Limits",
+      "alt": "Konnect 2.0 Limits on Android 16"
+    },
+    {
+      "src": "assets/screenshots/schedule.png",
+      "label": "Schedule",
+      "alt": "Konnect 2.0 Schedule on Android 16"
+    },
+    {
+      "src": "assets/screenshots/lock.png",
+      "label": "Lock",
+      "alt": "Konnect 2.0 Lock on Android 16"
+    }
+  ],
   "releases": [
+    {
+      "version": "2.0.0",
+      "versionCode": 20000,
+      "date": "2026-12-24",
+      "apk": "Konnect-2.0.0.apk",
+      "size": 45771609,
+      "sha256": "5d72ae5f5f8a5dc6089b1028d09cc88e4d832469a7ad7beda176d83b997114a4",
+      "minAndroid": "7.0",
+      "signerSha256": "17:1D:10:32:46:07:28:06:9D:8D:5B:3B:08:99:B4:6B:98:6D:54:7C:9A:60:36:FD:4F:5D:A4:C8:84:11:25:8C",
+      "notes": [
+        "Redesigned dashboard and settings experience.",
+        "Movable floating button for quick dashboard access.",
+        "Improved usage tracking, history and daily limits.",
+        "Focus mode, DM-only mode and scheduled restrictions.",
+        "Biometric app lock and notification controls.",
+        "Improved shared Reel viewing without recommendation chaining.",
+        "Unfollow options through your Following list.",
+        "Improved navigation, loading and session handling.",
+        "Updated dependencies and Android build security.",
+        "Continued support for ARM64 and ARMv7 devices."
+      ]
+    },
     {
       "version": "1.0.0",
       "versionCode": 10000,

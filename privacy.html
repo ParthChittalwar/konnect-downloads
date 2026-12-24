@@ -4,45 +4,51 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Konnect — Privacy</title>
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
 <link rel="icon" href="assets/favicon.png">
 <link rel="stylesheet" href="style.css">
-</head>
-<body>
+<script defer src="app.js"></script></head>
+<body class="legal">
 <a class="skip" href="#main">Skip to content</a>
-<header class="site"><a class="brand" href="./"><img src="assets/icon-192.png" alt="" width="36" height="36"> Konnect</a><nav aria-label="Main"><a href="./">Home</a></nav></header>
+<header class="site"><a class="brand" href="index.html"><img src="assets/icon-192.png" alt="" width="36" height="36"> Konnect</a><nav aria-label="Main"><button class="theme icon" aria-label="Change theme">Theme</button><a href="index.html">Home</a></nav></header>
 <main id="main">
   <h1>Privacy</h1>
-  <p class="meta">Last updated: 2026-11-23 · applies to the Konnect Android app and to this download site.</p>
+  <p class="meta">Last updated: 2026-12-21 · applies to the Konnect Android app and to this download site.</p>
 
   <section aria-labelledby="sum"><h2 id="sum">In short</h2>
     <ul>
-      <li>Konnect has <strong>no servers, no accounts, no ads, no analytics and no crash reporting</strong> of its own.</li>
+      <li>Konnect has <strong>no servers, no accounts, no ads, no remote analytics and no crash reporting</strong> of its own.</li>
       <li>Konnect does <strong>not read, store or send</strong> your Instagram password, cookies or session.</li>
       <li>You use Instagram's own website inside the app. <strong>Instagram (Meta) receives what it normally receives</strong> when you use its website, under its own terms and privacy policy.</li>
     </ul></section>
 
   <section aria-labelledby="how"><h2 id="how">How Konnect works with your data</h2>
-    <p>Konnect loads <code>instagram.com</code> in Android's built-in web view. You log in on Instagram's page. Instagram's site stores its normal cookies and site data in the app's private storage on your phone, so you stay logged in. Konnect itself keeps no profile, database or history.</p>
-    <p>The only network connections are the web view's connections to Instagram and Meta's servers (including their content delivery servers) and, if you choose “Log in with Facebook”, to Facebook's login pages. Links to other websites open in your phone's browser, not in Konnect.</p>
+    <p>Konnect loads <code>instagram.com</code> in Android's built-in web view. You log in on Instagram's page. Instagram's site stores its normal cookies and site data in the app's private storage on your phone, so you stay logged in. Konnect does not store your browsing history. Version 2.0 stores local usage records as described below.</p>
+    <p>For version 1.0.0 the only network connections are the web view's connections to Instagram and Meta's servers (including their content delivery servers) and, if you choose “Log in with Facebook”, to Facebook's login pages. Links to other websites open in your phone's browser, not in Konnect.</p>
     <p>The restrictions (blocking Explore, general Reels and Reel swiping) run on your phone. Nothing about them is sent anywhere.</p>
     <p>To remove stored data: Android Settings → Apps → Konnect → Storage → Clear data, or uninstall the app. The production release disables Android app-data backup. Device-to-device transfer behavior may vary by Android version and manufacturer.</p></section>
 
+  <section aria-labelledby="local"><h2 id="local">Version 2.0</h2>
+    <p>Settings, focus and access windows, daily totals and session start and end times stay on your device. The app retains up to 35 active dates with up to 128 recent intervals per date. Settings &rarr; Reset usage statistics removes these records without clearing your Instagram login.</p>
+    <p>Manual or opt-in update checks request the public release list from GitHub Pages. GitHub receives ordinary connection information, including your IP address. No usage data goes with the request. Android handles optional device authentication and local notifications. Konnect never receives your biometric data.</p>
+  </section>
   <section aria-labelledby="perm"><h2 id="perm">Permissions</h2>
     <p>These are the permissions the app declares in this release. Konnect does not ask for camera, microphone, location, contacts or SMS permissions.</p>
     <div class="table-wrap"><table>
       <tr><th scope="col">Permission</th><th scope="col">Why it is there</th></tr>
-      <tr><td>Internet</td><td>To load Instagram.</td></tr>
+      <tr><td>Internet</td><td>To load Instagram and check for updates when requested.</td></tr>
       <tr><td>Vibrate</td><td>Declared by the app framework; Konnect does not use it to track you.</td></tr>
       <tr><td>App-internal receiver permission (<code>com.anonymous.konvo.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code>)</td><td>Added automatically by Android libraries to keep the app's own internal broadcasts private to the app. It gives access to none of your data. The package name <code>com.anonymous.konvo</code> is kept from the app's former name, Konvo, so existing installations update in place.</td></tr>
+      <tr><td>Biometrics (2.0)</td><td>Optional Android authentication with device credential fallback on supported devices.</td></tr>
+      <tr><td>Notifications (2.0)</td><td>Optional local reminders for time limits, focus sessions and scheduled access.</td></tr>
     </table></div></section>
 
   <section aria-labelledby="site"><h2 id="site">This website</h2>
-    <p>This site is a static page hosted on GitHub Pages. It sets no cookies, includes no analytics, fonts or other third-party resources. GitHub, as the host, may log visits (such as IP addresses) under its own privacy statement. The APK files are hosted as GitHub Releases.</p></section>
+    <p>This site is a static page hosted on GitHub Pages. It stores only your chosen theme in local browser storage. It sets no cookies and uses no visitor analytics or third-party resources. GitHub, as the host, may log visits (such as IP addresses) under its own privacy statement. The APK files are hosted as GitHub Releases.</p></section>
 
   <section aria-labelledby="not"><h2 id="not">What Konnect does not do</h2>
     <ul><li>It does not post, like, follow or message for you, and does not collect other people's data.</li>
-    <li>It does not sell or share data; it has no way to collect any.</li></ul></section>
+    <li>It does not sell or share local usage statistics.</li></ul></section>
 
   <section aria-labelledby="contact"><h2 id="contact">Questions</h2>
     <p>Open an issue on this repository's <a data-issues href="https://github.com/ParthChittalwar/konnect-downloads/issues">issues page</a>. Please do not post passwords, login codes or private messages. Changes to this policy will be dated above.</p></section>

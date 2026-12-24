@@ -1,109 +1,81 @@
 <!doctype html>
-<html lang="en">
-<head>
+<html lang="en"><head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Konnect — Instagram without the doomscroll (Android)</title>
-<meta name="description" content="Konnect is an unofficial Android app that opens the real Instagram website with Explore and Reels scrolling blocked. Stories, profiles, DMs and comments work as usual. Free APK download.">
-<meta name="color-scheme" content="dark">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
-<link rel="icon" href="assets/favicon.png">
-<link rel="stylesheet" href="style.css">
-</head>
-<body>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Konnect for Android — Instagram without endless Reels</title>
+<meta name="description" content="Download Konnect for Android. Keep Instagram messages, Stories and profiles while blocking Explore and endless Reels. Preview the 2.0 dashboard and focus tools.">
+<meta name="color-scheme" content="dark light">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Konnect">
+<meta property="og:title" content="Konnect for Android — Stay connected. Skip the scroll.">
+<meta property="og:description" content="Keep the conversations. Block Explore and the Reels feed. Discover Konnect’s new focus tools for Android.">
+<meta property="og:url" content="https://parthchittalwar.github.io/konnect-downloads/">
+<meta property="og:image" content="https://parthchittalwar.github.io/konnect-downloads/assets/social.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Konnect for Android with the 2.0 dashboard">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.png"><link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+</head><body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="site">
-  <a class="brand" href="./"><img src="assets/icon-192.png" alt="" width="34" height="34"> Konnect</a>
-  <nav aria-label="Main"><a href="#install">Install</a><a href="#verify">Verify</a><a href="#update">Update</a><a href="#faq">FAQ</a><a href="privacy.html">Privacy</a></nav>
-</header>
+<header><div class="wrap nav">
+<a class="brand" href="index.html"><img width="36" height="36" src="assets/icon-192.png" alt="">Konnect</a>
+<nav id="links" aria-label="Main"><a href="#what">Features</a><a href="#privacy">Privacy</a><a href="#install">Install</a><a href="#history-section">Releases</a><a href="#faq">FAQ</a></nav>
+<div class="tools"><button class="icon theme" aria-label="Switch theme" title="Switch theme">☼</button><a class="pill small" href="#release">Download <span aria-hidden="true">↓</span></a><button id="menu" aria-expanded="false" aria-controls="links" aria-label="Menu">☰</button></div>
+</div></header>
+<template id="offline-release">{"repository":"ParthChittalwar/konnect-downloads","asset":"Konnect.apk","signerSha256":"17:1D:10:32:46:07:28:06:9D:8D:5B:3B:08:99:B4:6B:98:6D:54:7C:9A:60:36:FD:4F:5D:A4:C8:84:11:25:8C","screenshots":[{"src":"assets/screenshots/dashboard.png","label":"Dashboard","alt":"Konnect 2.0 Dashboard on Android 16"},{"src":"assets/screenshots/history.png","label":"History","alt":"Konnect 2.0 History on Android 16"},{"src":"assets/screenshots/focus.png","label":"Focus","alt":"Konnect 2.0 Focus on Android 16"},{"src":"assets/screenshots/limits.png","label":"Limits","alt":"Konnect 2.0 Limits on Android 16"},{"src":"assets/screenshots/schedule.png","label":"Schedule","alt":"Konnect 2.0 Schedule on Android 16"},{"src":"assets/screenshots/lock.png","label":"Lock","alt":"Konnect 2.0 Lock on Android 16"}],"releases":[{"version":"2.0.0","versionCode":20000,"date":"2026-12-24","apk":"Konnect-2.0.0.apk","size":45771609,"sha256":"5d72ae5f5f8a5dc6089b1028d09cc88e4d832469a7ad7beda176d83b997114a4","minAndroid":"7.0","signerSha256":"17:1D:10:32:46:07:28:06:9D:8D:5B:3B:08:99:B4:6B:98:6D:54:7C:9A:60:36:FD:4F:5D:A4:C8:84:11:25:8C","notes":["Redesigned dashboard and settings experience.","Movable floating button for quick dashboard access.","Improved usage tracking, history and daily limits.","Focus mode, DM-only mode and scheduled restrictions.","Biometric app lock and notification controls.","Improved shared Reel viewing without recommendation chaining.","Unfollow options through your Following list.","Improved navigation, loading and session handling.","Updated dependencies and Android build security.","Continued support for ARM64 and ARMv7 devices."]},{"version":"1.0.0","versionCode":10000,"date":"2026-11-25","apk":"Konnect-1.0.0.apk","size":45446330,"sha256":"9a1c9c2fbc810746fd36667a7c60483cdbc7469431979dcb6584751992c4fcc5","minAndroid":"7.0","signerSha256":"17:1D:10:32:46:07:28:06:9D:8D:5B:3B:08:99:B4:6B:98:6D:54:7C:9A:60:36:FD:4F:5D:A4:C8:84:11:25:8C","notes":["First public release of Konnect (formerly Konvo)."]}]}</template>
 <main id="main">
-  <section class="hero" aria-labelledby="h1">
-    <img class="mark" src="assets/icon-192.png" alt="Konnect logo: two interlocking rings" width="84" height="84">
-    <h1 id="h1">Use Instagram. Skip the doomscroll.</h1>
-    <p class="lead">Konnect opens the real Instagram website inside an Android app and blocks the endless parts: Explore and Reels scrolling. Your account, your friends, your messages — nothing else changes.</p>
-    <a id="download" class="btn" href="https://github.com/ParthChittalwar/konnect-downloads/releases/latest" aria-disabled="false">Download the APK</a>
-    <p id="latest-meta" class="meta" aria-live="polite">Loading version information…</p>
-    <noscript><p class="meta">JavaScript is off: see the <a href="https://github.com/ParthChittalwar/konnect-downloads/releases/latest">latest release on GitHub</a>.</p></noscript>
-    <dl id="facts" class="facts" hidden>
-      <div><dt>Latest version</dt><dd id="fact-version"></dd></div>
-      <div><dt>Released</dt><dd id="fact-date"></dd></div>
-      <div><dt>Android</dt><dd id="fact-android"></dd></div>
-      <div><dt>Size</dt><dd id="fact-size"></dd></div>
-    </dl>
-    <p class="disclaimer"><strong>Unofficial app.</strong> Konnect is not affiliated with, endorsed by, or sponsored by Instagram or Meta. “Instagram” is a trademark of Meta Platforms, Inc.</p>
-  </section>
-
-  <section aria-labelledby="what">
-    <h2 id="what">What Konnect does</h2>
-    <div class="cols">
-      <div class="card"><h3>Works as usual</h3><ul>
-        <li>Log in with your own Instagram account</li><li>Home feed, Stories and profiles</li><li>Direct messages and comments</li><li>Search for people</li>
-        <li>Reels that a friend sends you in a chat open and play — one at a time</li></ul></div>
-      <div class="card"><h3>Blocked on purpose</h3><ul>
-        <li>The Explore page</li><li>The general Reels feed</li><li>Swiping on to “suggested” Reels after you open a shared one</li></ul></div>
-    </div>
-    <p>Konnect is not a copy of Instagram and has no feed of its own. It shows Instagram's actual website; the restrictions are applied on your phone. There are no settings to switch them off, so they hold when you are tired and tempted.</p>
-  </section>
-
-  <section id="shots-section" aria-labelledby="shots-h" hidden>
-    <h2 id="shots-h">Screenshots</h2>
-    <div id="shots" class="shots" role="list"></div>
-  </section>
-
-  <section id="install" aria-labelledby="install-h">
-    <h2 id="install-h">Install</h2>
-    <p class="meta">Requires an Android phone. There is no iPhone version.</p>
-    <ol>
-      <li>On your Android phone, tap <strong>Download</strong> above and open the downloaded <code>Konnect.apk</code> (from the browser's download list or the Files app).</li>
-      <li>Android will ask you to allow installs from that app (your browser or Files). Allow it once; you can turn it off again afterwards.</li>
-      <li>Tap <strong>Install</strong>. If Google Play Protect asks about an app it has not seen before, choose <strong>Scan app</strong> or <strong>Install anyway</strong>.</li>
-      <li>Open Konnect and log in on Instagram's own page.</li>
-    </ol>
-    <p class="note">Konnect is not on the Play Store, so Android treats it as an app from outside the store. That is why these prompts appear. You can check that your download is genuine — see “Verify your download” below.</p>
-  </section>
-
-  <section id="verify" aria-labelledby="verify-h" hidden>
-    <h2 id="verify-h">Verify your download</h2>
-    <p>Every release lists a SHA-256 checksum and the fingerprint of the signing certificate.</p>
-    <div class="table-wrap"><table>
-      <tr><th scope="row">APK SHA-256</th><td><code id="verify-sha"></code></td></tr>
-      <tr><th scope="row">Signing certificate SHA-256</th><td><code id="fp"></code></td></tr>
-    </table></div>
-    <details><summary>How to check</summary>
-      <p>On Windows PowerShell: <code>Get-FileHash .\Konnect.apk -Algorithm SHA256</code> — it must equal the checksum above. With the Android SDK build-tools: <code>apksigner verify --print-certs Konnect.apk</code> — the signer's SHA-256 must equal the certificate fingerprint above. Android itself refuses to install an update signed by a different certificate.</p>
-      <p>Konnect was previously called Konvo. The certificate's subject name may still read “Konvo Release”: it is the same signing key, kept so that existing installations update in place. Trust the fingerprint, not the name.</p>
-    </details>
-  </section>
-
-  <section id="update" aria-labelledby="update-h">
-    <h2 id="update-h">Update to a new version</h2>
-    <p>Updates are manual. Come back to this page, download the new APK and install it <strong>over</strong> the existing app. Android checks that the new file is signed by the same developer and is newer, and asks you to confirm. Your login and app data are kept.</p>
-    <p>Already using Konvo? Konnect is the same app under a new name: install it over Konvo and you stay logged in. If you ever see “App not installed”, see the FAQ. Do <strong>not</strong> uninstall first unless you have to: uninstalling deletes the app's data and you would need to log in again.</p>
-  </section>
-
-  <section id="history-section" aria-labelledby="history-h">
-    <h2 id="history-h">Version history</h2>
-    <div id="history"></div>
-    <p id="history-empty" class="meta" hidden>Nothing published yet. The first release will appear here.</p>
-  </section>
-
-  <section id="faq" aria-labelledby="faq-h">
-    <h2 id="faq-h">Questions</h2>
-    <details><summary>Is Konnect official? Is it affiliated with Instagram?</summary><p>No. Konnect is an independent app. It is not made, endorsed or sponsored by Instagram or Meta. “Instagram” is a trademark of Meta Platforms, Inc.</p></details>
-    <details><summary>Could Instagram restrict my account for using it?</summary><p>Possibly. Instagram's terms are written for its own apps and website, and Instagram can change how its site works or ask you to verify a login at any time. Konnect does not automate anything, post for you or scrape data — it displays Instagram's website — but it is not an official app, so use it at your own risk and keep access to your account's recovery options.</p></details>
-    <details><summary>Does Konnect see my password or collect my data?</summary><p>You type your password on Instagram's own page inside the app. Konnect does not read, store or send your password, cookies or session, and it has no servers, accounts, ads or analytics. Details are on the <a href="privacy.html">privacy page</a>.</p></details>
-    <details><summary>Why isn't it on the Play Store?</summary><p>Konnect is distributed as a direct download for now. That also means it will not update itself: you update by installing a newer APK.</p></details>
-    <details><summary>Android says “App not installed” when I update.</summary><p>Usually one of: you have an older <em>test</em> build signed with a different key (uninstall it once, then install — you will need to log in again); the file you downloaded is older or the same version; the download is damaged (compare the SHA-256 above); or the phone is low on storage.</p></details>
-    <details><summary>Will an update keep me logged in?</summary><p>Yes when you install over the existing app (same developer signature, higher version). Uninstalling first removes the app's data, including the login.</p></details>
-    <details><summary>What if Instagram changes its website?</summary><p>Parts of Konnect may stop working until an update is released. Check this page for new versions.</p></details>
-    <details><summary>Is there an iPhone version?</summary><p>No. Konnect is Android only.</p></details>
-    <details><summary>How do I remove it?</summary><p>Uninstall it like any app (long-press the icon, then Uninstall). This also deletes its stored login.</p></details>
-  </section>
-</main>
-<footer>
-  <p>Konnect is an independent project and is not affiliated with, endorsed by, or sponsored by Instagram or Meta. Use at your own risk.</p>
-  <p><a href="privacy.html">Privacy</a> · <a data-releases href="https://github.com/ParthChittalwar/konnect-downloads/releases">All releases</a> · <a data-issues href="https://github.com/ParthChittalwar/konnect-downloads/issues">Report a problem</a> (please do not post passwords, codes or private messages)</p>
-</footer>
-<script src="app.js"></script>
-</body>
-</html>
+<div class="hero"><div class="wrap intro">
+<div class="pitch">
+<a class="eyebrow" href="#what"><span id="edition">Konnect 2.0 preview</span> <span aria-hidden="true">↗</span></a>
+<h1 id="h1">Stay connected.<br><span>Skip the scroll.</span></h1>
+<p>Keep the chats, Stories and people you follow. Konnect opens Instagram on Android with Explore and the endless Reels feed blocked.</p>
+<div class="actions"><a class="pill" id="download" href="https://github.com/ParthChittalwar/konnect-downloads/releases/latest/download/Konnect.apk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg><span id="cta">Download for Android</span></a><a class="guide" href="#install">Install guide <span aria-hidden="true">↘</span></a></div>
+<p id="latest-meta" aria-live="polite">Stable Android APK on GitHub Releases</p>
+</div>
+<figure id="shots-section" aria-label="Konnect 2.0 app screenshots">
+<div class="device"><button id="shots" aria-label="Enlarge screenshot"><img id="screen" src="assets/screenshots/dashboard.png" alt="Konnect 2.0 dashboard" width="540" height="1170" fetchpriority="high"></button></div>
+<figcaption><button id="prev" aria-label="Previous screenshot">←</button><span id="caption" aria-live="polite">Dashboard</span><button id="next" aria-label="Next screenshot">→</button></figcaption>
+</figure></div></div>
+<dialog id="zoom"><button id="close" aria-label="Close screenshot">×</button><img id="full" alt=""></dialog>
+<section id="what" class="wrap"><div class="kicker">Inside Konnect 2.0</div><h2>Decide when to open Instagram.</h2>
+<p id="preview">These tools are in the 2.0 preview. The current public APK includes the permanent Explore and Reels restrictions.</p>
+<div class="grid">
+<article><div class="number">01</div><h3>Your dashboard</h3><p>See today’s time, your active mode and what’s left of your limit before opening Instagram.</p><button data-show="0">View dashboard <span aria-hidden="true">↗</span></button></article>
+<article><div class="number">02</div><h3>Usage history</h3><p>Compare seven days with the previous week. Review session lengths and 30 days of activity on your phone.</p><button data-show="1">View history <span aria-hidden="true">↗</span></button></article>
+<article><div class="number">03</div><h3>Focus modes</h3><p>Choose Standard, Focus or DM only. Start a timed session to return to your usual mode automatically.</p><button data-show="2">View focus <span aria-hidden="true">↗</span></button></article>
+<article><div class="number">04</div><h3>Daily limits</h3><p>Choose a preset or enter your own minutes. Set a warning and optionally allow one five-minute extension.</p><button data-show="3">View limits <span aria-hidden="true">↗</span></button></article>
+<article><div class="number">05</div><h3>Access windows</h3><p>Set hours by weekday, weekend or individual days. Overnight windows can run past midnight.</p><button data-show="4">View schedule <span aria-hidden="true">↗</span></button></article>
+<article><div class="number">06</div><h3>Device lock</h3><p>On supported Android 11+ devices, require a strong biometric or your device credential after a break.</p><button data-show="5">View lock <span aria-hidden="true">↗</span></button></article>
+</div></section>
+<section class="wrap split" id="compare"><div><div class="kicker">The difference</div><h2>What stays.<br>What changes.</h2></div>
+<table><caption>Instagram compared with Konnect in Standard mode</caption><thead><tr><th scope="col">Experience</th><th scope="col">Instagram</th><th scope="col">Konnect</th></tr></thead><tbody>
+<tr><th scope="row">Messages</th><td>Available</td><td>Available</td></tr><tr><th scope="row">Stories & profiles</th><td>Available</td><td>Available</td></tr><tr><th scope="row">Explore</th><td>Available</td><td>Blocked</td></tr><tr><th scope="row">Reels feed</th><td>Continuous</td><td>Blocked</td></tr><tr><th scope="row">Reel from a friend</th><td>Can lead to more</td><td>One at a time</td></tr>
+</tbody></table></section>
+<section id="privacy" class="wrap split"><div><div class="kicker">Privacy & security</div><h2>Your activity stays on your phone.</h2></div>
+<div><h3>Sign in with Instagram</h3><p>Konnect displays Instagram’s own website. Instagram handles login and receives your activity under its own terms.</p>
+<h3>Local by design</h3><p>Konnect 2.0 keeps usage records on the device. Reset them without clearing your Instagram login. Update checks contact GitHub Pages.</p>
+<a href="privacy.html">Read the privacy policy →</a></div></section>
+<section class="wrap" id="release"><div class="kicker">Latest public release</div><h2>Download Konnect</h2>
+<dl id="facts" hidden><div><dt>Version</dt><dd id="fact-version"></dd></div><div><dt>Released</dt><dd id="fact-date"></dd></div><div><dt>APK size</dt><dd id="fact-size"></dd></div><div><dt>Android</dt><dd id="fact-android"></dd></div></dl>
+<div class="actions"><a class="pill" id="apk" href="https://github.com/ParthChittalwar/konnect-downloads/releases/latest/download/Konnect.apk">Download APK ↓</a><a href="#verify">Verify download ↓</a><a data-releases href="https://github.com/ParthChittalwar/konnect-downloads/releases">GitHub Releases ↗</a></div></section>
+<section class="wrap split" id="install"><div><div class="kicker">Getting started</div><h2>Install & update</h2></div>
+<div><h3>First installation</h3><ol><li>Download Konnect.apk on your Android phone. Check the file before opening it.</li><li>Open the APK from Downloads. If Android asks, allow this browser or file manager to install unknown apps.</li><li>Tap Install. Turn off that permission again, then open Konnect and sign in on Instagram’s page.</li></ol>
+<h3 id="update">Updating from Konnect or Konvo</h3><p>Download the newer APK and install it over the existing app. Choose Update. Uninstalling first deletes the saved session. Instagram may still ask you to sign in again.</p></div></section>
+<section class="wrap split" id="verify" hidden><div><div class="kicker">Integrity check</div><h2>Verify your APK</h2></div>
+<div><h3>1. Check the file</h3><p>In PowerShell, open your download folder and run</p><code>Get-FileHash .\Konnect.apk -Algorithm SHA256</code><p>Expected SHA-256 for the latest release</p><code id="verify-sha"></code>
+<h3>2. Check the signing certificate</h3><p>Use Android SDK Build Tools to run</p><code>apksigner verify --verbose --print-certs Konnect.apk</code><p>Confirm verification succeeds and the signer’s SHA-256 matches this fingerprint</p><code id="fp"></code>
+<p>Ignore letter case and colon separators. The certificate may still say Konvo. Stop if either check fails.</p></div></section>
+<section id="history-section" class="wrap split"><div><div class="kicker">Release archive</div><h2>Changelog</h2></div><div><div id="history"></div><p hidden id="history-empty">No public builds yet.</p><a data-releases href="https://github.com/ParthChittalwar/konnect-downloads/releases">All releases on GitHub ↗</a></div></section>
+<section id="faq" class="wrap split"><div><div class="kicker">FAQ</div><h2>Questions</h2></div><div>
+<details><summary>Is this an official Instagram app?</summary><p>No. Konnect is independent and uses the Instagram website. Instagram can change its site, request verification or restrict access. Keep your account recovery options up to date.</p></details>
+<details><summary>Can I turn the restrictions off?</summary><p>Explore and the general Reels feed stay blocked. Standard mode allows a Reel sent in a chat, one at a time. Focus and DM only block shared Reels.</p></details>
+<details><summary>Can I install it on an iPhone?</summary><p>Konnect is available only as an Android APK.</p></details>
+<details><summary>Why does Android say “App not installed”?</summary><p>Check storage, the Android requirement and the checksum. An older version or a build signed with a different key cannot update your current app. Keep your current installation while you investigate.</p></details>
+<details><summary>Does it update automatically?</summary><p>You choose when to install an update. In 2.0 you can check from the dashboard and enable reminders.</p></details>
+<details><summary>What happens if Instagram changes?</summary><p>Navigation and filtering may need an update. Check the latest release or report a problem without sharing personal information.</p></details>
+</div></section></main>
+<footer><div class="wrap"><div class="foot"><a class="brand" href="index.html"><img width="32" height="32" src="assets/icon-192.png" alt="">Konnect</a><a href="https://github.com/ParthChittalwar/konnect-downloads">GitHub ↗</a><a href="privacy.html">Privacy policy</a><a data-issues href="https://github.com/ParthChittalwar/konnect-downloads/issues">Support ↗</a><a href="#main">Back to top ↑</a></div>
+<p>Konnect is independent and is not affiliated with, endorsed by or sponsored by Instagram or Meta. Use at your own risk. Never post passwords, codes or private messages in support requests.</p></div></footer>
+</body></html>
